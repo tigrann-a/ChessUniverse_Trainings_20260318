@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="ChessUniverse_Trainings_20260318.csproj" />
+  <Project Path="ChessConsole/ChessConsole.csproj" />
+  <Project Path="ClassLibrary/ClassLibrary.csproj" />
 </Solution>
